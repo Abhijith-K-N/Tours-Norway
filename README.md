@@ -29,4 +29,4 @@ live-server --port=3000
 ```
 
 ## Live Demo
-[View Live Site](https://abhijith-k-n.github.io/Tours-Norway)
+[View Live Site](https://tours-norway.vercel.app/)
